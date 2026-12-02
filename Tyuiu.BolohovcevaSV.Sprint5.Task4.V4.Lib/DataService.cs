@@ -1,0 +1,17 @@
+﻿using System;
+using System.IO;
+using tyuiu.cources.programming.interfaces.Sprint5;
+
+namespace Tyuiu.BolohovcevaSV.Sprint5.Task4.V4.Lib
+{
+    public class DataService : ISprint5Task4V4
+    {
+        public double LoadFromDataFile(string path)
+        {
+            string strX = File.ReadAllText(path);
+            double y = Convert.ToDouble(strX);
+            double res = ((0.25 * y) / Math.Cos(y));
+            return res;
+        }
+    }
+}
