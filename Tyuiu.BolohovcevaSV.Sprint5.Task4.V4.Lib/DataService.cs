@@ -12,6 +12,8 @@ namespace Tyuiu.BolohovcevaSV.Sprint5.Task4.V4.Lib
             string strX = File.ReadAllText(path);
             double y = Convert.ToDouble(strX, CultureInfo.InvariantCulture);
             double res = ((0.25 * y) / Math.Cos(y));
+            res = Math.Round(res, 3);
+
             return res;
         }
     }
