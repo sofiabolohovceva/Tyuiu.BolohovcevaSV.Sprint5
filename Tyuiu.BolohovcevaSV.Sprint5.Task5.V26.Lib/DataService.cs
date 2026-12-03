@@ -1,5 +1,6 @@
 ﻿using System;
 using System.IO;
+using System.Globalization;
 using tyuiu.cources.programming.interfaces.Sprint5;
 
 namespace Tyuiu.BolohovcevaSV.Sprint5.Task5.V26.Lib
@@ -21,7 +22,7 @@ namespace Tyuiu.BolohovcevaSV.Sprint5.Task5.V26.Lib
 
                     for (int i = 0; i < nums.Length; i++)
                     {
-                        double num = Convert.ToDouble(nums[i].Replace('.', ','));
+                        double num = Convert.ToDouble(nums[i], CultureInfo.InvariantCulture);
 
                         if (num > 0)
                         {
