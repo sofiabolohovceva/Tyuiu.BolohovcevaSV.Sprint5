@@ -29,7 +29,7 @@ namespace Tyuiu.BolohovcevaSV.Sprint5.Task7.V15.Lib
                     {
                         if ((word[i].Length != 2) && word[i] != "")
                         {
-                            strLine = strLine + word[i] + "";
+                            strLine = strLine + word[i] + " ";
                         }
                     }
 
