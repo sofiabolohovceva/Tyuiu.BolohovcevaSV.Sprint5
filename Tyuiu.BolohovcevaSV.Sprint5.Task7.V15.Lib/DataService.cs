@@ -8,7 +8,7 @@ namespace Tyuiu.BolohovcevaSV.Sprint5.Task7.V15.Lib
     {
         public string LoadDataAndSave(string path)
         {
-            string pathSaveFile = Path.Combine(Path.GetDirectoryName(path), "OutPutDataFileTask7V15.txt");
+            string pathSaveFile = Path.Combine(Path.GetTempPath(), "OutPutDataFileTask7V15.txt");
 
             FileInfo fileInfo = new FileInfo(pathSaveFile);
             bool fileExists = fileInfo.Exists;
